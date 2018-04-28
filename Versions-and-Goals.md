@@ -1,4 +1,4 @@
-*Main Goal: Make a visual novel we can be proud of ourselves.*
+**Main Goal: Make a visual novel we can be proud of ourselves.**
 
 ### Versions:
 * Pre-Demo – Concept of how the visual novel works. Doesn't really include story yet at this point.
