@@ -2,7 +2,6 @@ Bolded items should be prioritized.
 
 ### Graphics
 * **One-two character concepts with sad/glad expression**
-* Two simple backgrounds
 * Menu art
 
 ### Audio
