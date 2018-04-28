@@ -9,8 +9,9 @@ Bolded items should be prioritized.
 * A few simple reaction SFX
 
 ### Programming
-* **Connect Twine to Unity**
-* Add graphics
+* **Scripts for reading story-files**
+* Saving/loading – VariableStorage
+* UI
 * Add sound
 * Pause menu
 
