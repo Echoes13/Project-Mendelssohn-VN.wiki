@@ -1,8 +1,14 @@
 Page for throwing out ideas.
 
-## Characters:
+## Characters
+### Protag-kun
+* Needs to have a wish and stake that are general enough for people to sympathise with
+* Wish should be builded upon so that it invokes stronger feelings later on in the game
+
+### Other characters
 * _Musician_ – Gentle person who stakes hearing or hands.
 * _Druid_ – Nature-loving person.
+* _Amnesiac_ – Person who has lost some of their memories (part of their stake)
 * _Entity_ – Takes form of a fox (or other animal).
 
 ## Competition:
