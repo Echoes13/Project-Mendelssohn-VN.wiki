@@ -16,9 +16,7 @@ Page for throwing out ideas.
 * _Airhead_ – "Marilyn Kisminov" Happy-go-lucky girl who doesn't have any grandiose dreams.
 
 ## Competition:
-* Worst competitors are voted out, which results in them losing their stakes.
-* When there are only three left, the finals are held, that are a bit different.
-    * Not still sure about this. Maybe it will just go on as normal until there are only 2 left.
+* Worst competitors are voted out, which results in them losing their stakes. The 1-2 last competitors are the winners.
 * Optimization by players is allowed
     * May lead to votes that are not made according to who should be thrown out, but according to who is the most probable to win
 * Entity gives the stakes if the player cannot decide.
@@ -28,4 +26,5 @@ Page for throwing out ideas.
     * Old man due to a bad attitude
     * Airhead due to giving up
     * Musician due to a misunderstanding
-    * _Player_ decides last dropout before the finals
+    * _Player_ decides
+    * _Player_ decides
