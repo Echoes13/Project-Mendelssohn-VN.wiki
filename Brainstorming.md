@@ -9,8 +9,10 @@ Page for throwing out ideas.
 * _Musician_ – Gentle person who stakes hearing or hands.
 * _Druid_ – Nature-loving person.
 * _Amnesiac_ – Person who has lost some of their memories (part of their stake)
-* _Entity_ – Takes form of a fox (or other animal).
+* _Entity_ – Takes form of a fox (or other animal). It's a fox. Not THE fox. Just fox.
 
 ## Competition:
 * Worst competitors are voted out, which results in them losing their stakes.
 * When there are only three left, the finals are held, that are a bit different.
+* Game optimization by players is allowed
+** May lead to votes that are not made according to who should be thrown out, but according to who is the most probable to win
