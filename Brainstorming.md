@@ -9,6 +9,7 @@ Page for throwing out ideas.
 ### Other characters
 * _Entity_ – Takes form of a fox (or other animal). It's a fox. Not THE fox. Just fox.
 * _Musician_ – "Felix" Gentle person who stakes hearing. Also becomes the "best friend" of protag-kun.
+    * Doesn't question Nova about the helmet due to his gentle nature
     * Heartbreaking moment when he loses his hearing.
 * _Witch_ – "Elysia" Mean-looking businesswoman within pharmaceuticals.
     * Was against the production of a drug 10 years ago, but now it has successfully been released by another company. Would have saved one million lives a year.
@@ -16,6 +17,7 @@ Page for throwing out ideas.
     * Asks if Nova uses the helmet for health issues.
 * _Amnesiac_ – "Kassandra" Girl who has lost some of her memories (part of her stake). Nice person, although she looks a bit like a delinquent.
     * Has a great wish that leaves her at disadvantage.
+    * Asks if wearing a space helmet is common (due to her amnesia).
     * Memories return after each voting.
 * _Old man_ – "Maverick" Made a choice in some war that led to the loss of many lives. Blames the government for it.
     * Is straightforward about being there to achieve his goal, not to please the others.
@@ -23,9 +25,11 @@ Page for throwing out ideas.
     * Bets his sight which he loses.
 * _Devilish guy_ – "Nathan (Nathair)" Manipulative person who seems nice, but does everything to win the competition.
     * Oh boy, what a guy... Is opportunist, not an invader.
+    * Asks if Nova wears a helmet to hide his/her identity.
     * Causes Marilyn and Felix to be voted out of the game.
 * _Airhead_ – "Marilyn Kisminov" Happy-go-lucky girl who doesn't have any grandiose dreams.
     * Doesn't have much at stake and is therefore manipulated to give up. Stake could be breaking up with her boyfriend.
+    * Just thinks Nova's helmet is cool.
     * Nobody thinks it's her real name.
 
 ## Competition:
