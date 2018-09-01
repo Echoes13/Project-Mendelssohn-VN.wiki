@@ -15,4 +15,4 @@ Page for throwing out ideas.
 * Worst competitors are voted out, which results in them losing their stakes.
 * When there are only three left, the finals are held, that are a bit different.
 * Game optimization by players is allowed
-** May lead to votes that are not made according to who should be thrown out, but according to who is the most probable to win
+    * May lead to votes that are not made according to who should be thrown out, but according to who is the most probable to win
