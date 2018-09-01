@@ -12,7 +12,7 @@ Page for throwing out ideas.
 * _Druid_ – Nature-loving person.
 * _Amnesiac_ – Person who has lost some of their memories (part of their stake).
 * _Old man_ – Made a choice in some war that led to the loss of many lives. Blames the government for it.
-* _Devilish_guy_ – Manipulative person who does everything to win the competition.
+* _Devilish guy_ – Manipulative person who seems nice, but does everything to win the competition.
 * _Girl with train driving clothes_ – Nice person, although she looks a bit like a delinquent.
 
 ## Competition:
